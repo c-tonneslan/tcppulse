@@ -27,7 +27,7 @@ Multi-target TCP latency monitor with a live TUI. Probes one or more hosts in pa
 
 I wanted a single command for the "is my flaky internet the wifi, the ISP, or that one service?" question. The standard answer is to open three terminals and run `ping`, `curl -w`, and `mtr` in parallel and squint. tcppulse is just that, one process, one screen, sparklines so trends are obvious.
 
-It's also a self-contained Rust + async + TUI exercise. About 400 lines of code across four files, no `unsafe`, no platform-specific bits.
+It's also a self-contained Rust + async + TUI exercise. About 450 lines of code across four files, no `unsafe`, no platform-specific bits.
 
 ## Install
 
